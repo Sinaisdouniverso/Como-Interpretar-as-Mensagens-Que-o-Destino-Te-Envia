@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sinais do Universo — Baixe por R$ 9,90</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🔮</text></svg>">
+
+  <meta name="description" content="Sinais do Universo: guia prático para interpretar horas iguais, sincronicidades e mensagens do destino. Oferta R$9,90." />
+  <style>
+    /* ====== CORES E TIPOGRAFIA ====== */
+    :root{
+      --bg: linear-gradient(180deg,#FBF7FF 0%, #F1E9FF 100%);
+      --accent:#B580FF;
+      --accent-2:#7A4DE0;
+      --cta:#FF7AC0;
+      --dark:#241233;
+      --muted:#7b6ea0;
+      --white:#fff;
+      --radius:16px;
+      --maxWidth:880px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-font-smoothing:antialiased;
+      background: var(--bg);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:28px 18px;
+    }
+
+    .wrap{
+      max-width:var(--maxWidth);
+      margin:28px auto;
+      background:rgba(255,255,255,0.75);
+      border-radius:20px;
+      padding:38px;
+      box-shadow: 0 30px 80px rgba(122,77,224,0.06);
+      backdrop-filter: blur(6px);
+    }
+
+    /* HERO */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:28px;
+      align-items:center;
+    }
+    .eyebrow{
+      color:var(--accent-2);
+      font-weight:700;
+      font-size:13px;
+      margin-bottom:8px;
+      letter-spacing:0.4px;
+    }
+    .headline{
+      font-family: "Playfair Display", serif;
+      font-size:34px;
+      color:var(--accent-2);
+      line-height:1.02;
+      margin-bottom:12px;
+    }
+    .subhead{
+      background:linear-gradient(90deg, rgba(255,122,192,0.12), rgba(181,128,255,0.06));
+      display:inline-block;
+      padding:8px 12px;
+      border-radius:10px;
+      color:var(--accent-2);
+      font-weight:700;
+      margin-bottom:18px;
+    }
+    .lead{color:var(--muted);max-width:640px;margin-bottom:18px;font-size:15px}
+
+    /* CTA primary */
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      border:0;border-radius:12px;padding:14px 18px;font-weight:800;cursor:pointer; text-transform:uppercase;
+      letter-spacing:0.6px;
+    }
+    .btn-primary{
+      background: linear-gradient(90deg,var(--cta),#FF96DA);
+      color:#22021a;
+      box-shadow:0 16px 44px rgba(255,122,192,0.12);
+      transition:transform .12s ease;
+    }
+    .btn-primary:hover{transform:translateY(-4px)}
+    .btn-ghost{
+      background:transparent;border:2px solid rgba(122,77,224,0.08);color:var(--accent-2);font-weight:700;padding:12px 16px;border-radius:10px;
+    }
+
+    /* BOOK column */
+    .book-col{display:flex;align-items:center;justify-content:center}
+    .book{
+      width:300px;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#fff,#faf6ff);box-shadow:0 24px 48px rgba(122,77,224,0.08);
+      padding:18px;
+    }
+    .book img{width:100%;height:auto;display:block;border-radius:8px}
+
+    /* SIMPLE features row */
+    .features{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .pill{background:rgba(122,77,224,0.06);color:var(--accent-2);padding:10px 12px;border-radius:999px;font-weight:700;font-size:13px}
+
+    /* CONTENT blocks (clean, no borders) */
+    .section{margin-top:28px}
+    .two-col{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start}
+    .box{background:linear-gradient(180deg,#fff,#fbf8ff);padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(122,77,224,0.03)}
+
+    .list-compact{color:var(--muted);line-height:1.9}
+    .list-compact li{margin-bottom:8px}
+
+    /* PRICE BOX */
+    .price-box{
+      text-align:center;padding:26px;border-radius:14px;background:linear-gradient(180deg,#fff,#FEF6FF);box-shadow:0 18px 60px rgba(122,77,224,0.06);
+    }
+    .price-box .old{color:var(--muted);text-decoration:line-through;font-size:13px;margin-bottom:6px;display:block}
+    .price-box .new{font-size:28px;color:var(--accent-2);font-weight:900;margin-bottom:8px}
+    .price-desc{color:var(--muted);margin-bottom:12px}
+
+    /* TESTIMONIALS */
+    .testimonials{display:flex;gap:12px;flex-wrap:wrap}
+    .testi{background:linear-gradient(180deg,#fff,#fbf8ff);padding:14px;border-radius:12px;flex:1;min-width:200px;color:var(--muted);font-size:14px}
+
+    /* FINAL CTA */
+    .final{
+      margin-top:28px;padding:24px;border-radius:14px;background:linear-gradient(180deg,var(--accent-2),#5a39b4);color:#fff;text-align:center;
+    }
+    .final h3{font-size:18px;margin-bottom:8px}
+    .final p{opacity:0.95;margin-bottom:12px}
+
+    /* fixed buy bar mobile */
+    .buy-fixed{
+      position:fixed;left:16px;right:16px;bottom:18px;background:linear-gradient(90deg,var(--cta),#FF7AC0);padding:12px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 20px 60px rgba(122,77,224,0.12);z-index:999;
+    }
+    .buy-fixed .title{font-weight:800;color:#20021a}
+    .buy-fixed .price{font-weight:900;color:#20021a}
+
+    /* responsive */
+    @media(max-width:980px){
+      .hero, .two-col{grid-template-columns:1fr}
+      .book{width:260px}
+    }
+    @media(max-width:560px){
+      .wrap{padding:22px}
+      .headline{font-size:26px}
+      .btn{padding:12px 14px}
+      .book{width:210px}
+    }
+
+  </style>
+</head>
+<body>
+
+  <main class="wrap" role="main" aria-labelledby="headline">
+    <!-- HERO (Lovable style: no header/menu) -->
+    <section class="hero" aria-describedby="subhead">
+      <div>
+        <div class="eyebrow">Sinais do Universo — E-book + Mapa Espiritual</div>
+        <h1 id="headline" class="headline">O Universo Está Tentando Falar Com Você.</h1>
+        <div id="subhead" class="subhead">Você vai continuar ignorando os sinais?</div>
+        <p class="lead">Aprenda hoje a interpretar horas iguais, sincronicidades, intuições e avisos espirituais que podem mudar seu destino. Guia prático, direto e com exercícios para ativar sua intuição.</p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="openCheckout()">QUERO DESPERTAR AGORA — BAIXAR O GUIA IMEDIATO</button>
+          <button class="btn btn-ghost" onclick="document.getElementById('bonus').scrollIntoView({behavior:'smooth'})">VER BÔNUS</button>
+        </div>
+
+        <div class="features" aria-hidden="true" style="margin-top:18px">
+          <span class="pill">🔮 Horas iguais</span>
+          <span class="pill">🔢 Números repetidos</span>
+          <span class="pill">💗 Sinais amorosos</span>
+        </div>
+      </div>
+
+      <aside class="book-col" aria-hidden="true">
+        <div class="book" role="img" aria-label="Capa do e-book Sinais do Universo">
+          <img src="capa.png" alt="Capa 3D do e-book Sinais do Universo">
+        </div>
+      </aside>
+    </section>
+
+    <!-- clean content area -->
+    <section class="section">
+      <div class="two-col">
+        <div>
+          <div class="box">
+            <h3 style="color:var(--accent-2);margin-bottom:10px">O guia que vai abrir seus olhos espirituais</h3>
+            <p style="color:var(--muted);margin-bottom:12px">Um manual prático com exemplos reais, exercícios simples e um checklist imprimível. Perfeito para quem sente que o universo tenta se comunicar.</p>
+
+            <ul class="list-compact" aria-hidden="false" style="margin-top:12px">
+              <li>• Como identificar sincronicidades</li>
+              <li>• Significado de horas iguais e números</li>
+              <li>• Sinais amorosos e sinais de alerta</li>
+              <li>• Exercícios para desenvolver sua intuição</li>
+              <li>• Checklist final + Modelo de Mapa Espiritual</li>
+            </ul>
+          </div>
+
+          <div class="section" style="margin-top:18px">
+            <div class="box">
+              <h4 style="color:var(--accent-2);margin-bottom:8px">Você vai decodificar sinais que mudam caminhos</h4>
+              <p style="color:var(--muted)">Capítulos fáceis de ler e exercícios práticos: Desafio 48h, Ritual do Número, Diário de Sinais e mais — para resultados reais em dias.</p>
+            </div>
+          </div>
+
+          <div class="section" style="margin-top:18px">
+            <div class="box">
+              <h4 style="color:var(--accent-2);margin-bottom:10px">O que dizem quem já despertou</h4>
+              <div class="testimonials" role="list">
+                <div class="testi" role="listitem"><strong>Mariana P.</strong><div style="margin-top:8px">"Comecei a ver 22:22 sempre — seguindo as dicas, tudo começou a fazer sentido."</div></div>
+                <div class="testi" role="listitem"><strong>Lucas M.</strong><div style="margin-top:8px">"Os exercícios realmente funcionam. A intuição ficou mais clara em poucos dias."</div></div>
+                <div class="testi" role="listitem"><strong>Paula R.</strong><div style="margin-top:8px">"O mapa espiritual foi preciso. Valeu cada centavo."</div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PRICE / OFFER -->
+        <aside>
+          <div class="price-box" role="region" aria-labelledby="precoTitle">
+            <div id="precoTitle" style="color:var(--accent-2);font-weight:800;margin-bottom:6px">Preço Promocional de Lançamento</div>
+            <div class="old">De: R$ 59,90</div>
+            <div class="new">Por apenas R$ 9,90</div>
+            <div class="price-desc">Conteúdo completo + bônus — oferta de lançamento por tempo limitado.</div>
+            <button class="btn btn-primary btn-buy" onclick="openCheckout()">🚨 LIBERAR AGORA — ÚLTIMA CHANCE COM DESCONTO</button>
+            <div style="color:var(--muted);font-size:13px;margin-top:10px">Garantia incondicional de 7 dias • Pagamento seguro</div>
+          </div>
+
+          <div class="section" style="margin-top:16px">
+            <div class="box" id="bonus">
+              <h4 style="color:var(--accent-2);margin-bottom:10px">Bônus Exclusivo: Mapa Espiritual Personalizado</h4>
+              <p style="color:var(--muted);margin-bottom:10px">Adicione o Mapa (upsell) após a compra: PDF com carta principal, energia atual, bloqueios e ritual recomendado.</p>
+              <button class="btn btn-ghost" onclick="document.getElementById('formMap').scrollIntoView({behavior:'smooth'})">PEÇA SEU MAPA APÓS A COMPRA</button>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+    <!-- final urgent CTA -->
+    <section class="section">
+      <div class="final" role="region" aria-label="Oferta final">
+        <h3>⚠️ O Universo Já Te Mostrou Sinais.</h3>
+        <p>Vai continuar deixando as mensagens passarem sem resposta? Oferta limitada — pode acabar a qualquer momento.</p>
+        <button class="btn btn-primary" onclick="openCheckout()">SIM! EU QUERO O GUIA AGORA — LIBERAR DOWNLOAD IMEDIATO</button>
+      </div>
+    </section>
+
+    <footer style="margin-top:18px;text-align:center;color:var(--muted);font-size:13px">
+      © <span id="year"></span> Sinais do Universo — Todos os direitos reservados
+    </footer>
+  </main>
+
+  <!-- MOBILE FIXED CTA -->
+  <div id="buyFixed" class="buy-fixed" role="complementary" aria-hidden="false" style="display:none">
+    <div style="display:flex;gap:12px;align-items:center">
+      <img src="capa.png" alt="Capa" style="width:44px;height:44px;border-radius:8px;object-fit:cover">
+      <div style="font-size:14px;font-weight:700;color:#20021a">Sinais do Universo</div>
+    </div>
+    <div style="display:flex;gap:12px;align-items:center">
+      <div class="price" style="font-weight:900;color:#20021a">R$ 9,90</div>
+      <button class="btn btn-primary" onclick="openCheckout()" style="padding:10px 12px">COMPRAR AGORA</button>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Troque aqui pelo link real do seu checkout PerfectPay
+    const checkoutUrl = 'https://checkout.perfectpay.com.br/pay/PPU38CQ3O1S?'; // <-- COLE O LINK DO PERFECTPAY AQUI
+
+    function openCheckout(){
+      if(checkoutUrl === '#'){
+        // Fallback: scroll até preço e exibir mensagem (substituir com URL real)
+        document.querySelector('.price-box').scrollIntoView({behavior:'smooth'});
+        alert('Substitua checkoutUrl no script pelo link da PerfectPay para redirecionamento real.');
+      } else {
+        window.location.href = checkoutUrl;
+      }
+    }
+
+    // Mostrar buy-fixed no mobile
+    function handleResize(){
+      const el = document.getElementById('buyFixed');
+      if(window.innerWidth < 980){ el.style.display = 'flex'; } else { el.style.display = 'none'; }
+    }
+    window.addEventListener('resize', handleResize);
+    handleResize();
+  </script>
+</body>
+</html>
